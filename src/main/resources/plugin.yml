@@ -1,0 +1,33 @@
+name: BackTP
+version: '${version}'
+main: io.github.hsdhdxhhx.backtp.BackTPPlugin
+api-version: '1.21'
+description: Returns players to their previous teleport or death location.
+author: hsdhdxhhx
+
+commands:
+  back:
+    description: Teleport to your previous saved location.
+    usage: /back
+    permission: backtp.back
+  backtp:
+    description: Manage BackTP plugin configuration.
+    usage: /backtp reload
+    permission: backtp.admin
+
+permissions:
+  backtp.back:
+    description: Allows using /back.
+    default: true
+  backtp.death:
+    description: Allows saving death locations for /back.
+    default: true
+  backtp.bypass.warmup:
+    description: Bypasses the /back warmup delay.
+    default: op
+  backtp.bypass.cooldown:
+    description: Bypasses the /back cooldown.
+    default: op
+  backtp.admin:
+    description: Allows reloading the plugin configuration.
+    default: op
